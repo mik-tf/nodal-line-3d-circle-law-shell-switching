@@ -1,0 +1,6 @@
+name = "nodal_line"
+version = "0.1.0"
+defaultTargets = ["NodalLine"]
+
+[[lean_lib]]
+name = "NodalLine"

@@ -1,0 +1,41 @@
+Build completed successfully (10 jobs).
+'NodalLine.bessel_shell_switch_partial' depends on axioms: [propext, Quot.sound]
+'NodalLine.bessel_shell_switch' depends on axioms: [propext, Quot.sound]
+'NodalLine.codim_one_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NodalLine.uniform_rank_rayleigh' depends on axioms: [propext, Quot.sound]
+leanchecker exit 0
+{
+  "ok": true,
+  "challenge": "lean/Challenge.lean",
+  "sha256": "abcbbf38136fb2f5c4ca658ad16ec64ec8479eb483f815f2138975cbe642c8e0",
+  "lines": 138,
+  "theorems": [
+    "NodalLine.bessel_shell_switch_partial",
+    "NodalLine.bessel_shell_switch",
+    "NodalLine.codim_one_obstruction",
+    "NodalLine.uniform_rank_rayleigh"
+  ],
+  "modules": [
+    "NodalLine"
+  ],
+  "axioms": {
+    "NodalLine.bessel_shell_switch_partial": [
+      "propext",
+      "Quot.sound"
+    ],
+    "NodalLine.bessel_shell_switch": [
+      "propext",
+      "Quot.sound"
+    ],
+    "NodalLine.codim_one_obstruction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "NodalLine.uniform_rank_rayleigh": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "errors": []
+}
