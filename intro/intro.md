@@ -2,7 +2,7 @@
 title: "Bound States Around a Circle: Axisymmetric Tails and Annular Shell Switching in a 3D Massive Nodal-Line Semimetal"
 author: "Michaël Perreault"
 description: "A plain-English companion to the uniform circle Birman-Schwinger law, axisymmetric double-logarithmic angular tail, and certified global annular shell channel switching in a three-dimensional massive nodal-line semimetal."
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 toc: false
 mainfont: "Latin Modern Roman"
@@ -29,7 +29,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **Keywords.** nodal-line semimetal, Birman-Schwinger operator, weak-coupling bound states, Bessel channel switching, Lean 4.
 
-*Version 1.0, 2026-12-30. DOI: to be added. Preprint. CC BY 4.0.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25822353](https://doi.org/10.5281/zenodo.25822353). Preprint. CC BY 4.0.*
 
 # From point edges to nodal rings {#sec.intro}
 

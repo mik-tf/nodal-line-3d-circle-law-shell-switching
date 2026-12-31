@@ -2,9 +2,11 @@
 
 Michaël Perreault (ORCID 0009-0003-0017-7658), Independent researcher
 
-Version 1.0, 2026-12-30.
+Version 1.0.1, 2026-12-31.
 
-(DOI to be added)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25822353.svg)](https://doi.org/10.5281/zenodo.25822353)
+
+(DOI: [10.5281/zenodo.25822353](https://doi.org/10.5281/zenodo.25822353))
 
 Repository: https://github.com/mik-tf/nodal-line-3d-circle-law-shell-switching
 

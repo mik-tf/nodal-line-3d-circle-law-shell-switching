@@ -2,7 +2,7 @@
 title: "Uniform circle Birman-Schwinger law, compact-support axisymmetric double-logarithmic tail, and annular shell switching in a 3D massive nodal-line semimetal"
 author: "Michaël Perreault"
 description: "Birman-Schwinger asymptotics for a 3D massive nodal-line semimetal with bounded second-moment attractive well: lower-gap exclusion, full circle-space unitary equivalence, uniform all-index logarithmic law, axisymmetric double-logarithmic angular tail, and certified global annular shell switching."
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 toc: false
 mainfont: "Latin Modern Roman"
@@ -34,7 +34,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **MSC 2020.** 81Q10, 35P15, 47A75, 47B06.
 
-*Version 1.0, 2026-12-30. DOI: to be added. Preprint. CC BY 4.0.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25822353](https://doi.org/10.5281/zenodo.25822353). Preprint. CC BY 4.0.*
 
 # Introduction {#sec.intro}
 
@@ -322,7 +322,7 @@ Two scope boundaries apply to these results. First, the uniform all-index bound 
 
 # Code and data {#sec.code}
 
-The code and data are archived at https://github.com/mik-tf/nodal-line-3d-circle-law-shell-switching; the archived DOI is added in version 1.0.1.
+The code and data are archived at https://github.com/mik-tf/nodal-line-3d-circle-law-shell-switching (DOI: 10.5281/zenodo.25822353).
 
 The Lean 4 formalization (`lean/NodalLine.lean`, `lean/NodalLine/OrderedField.lean`, `lean/NodalLine/BesselShellSwitch.lean`, `lean/NodalLine/UniformRankRayleigh.lean`, and `lean/AxiomsCheck.lean`), the exact rational certificate and numerical corroboration suite (`code/certify_exact.py`, `code/verify_nodal_line.py`, and `code/run_all.py`), the publication figure scripts (`figures/make_figures.py` and `intro/figures/make_figures.py`), and the output records (`results/certify_exact.txt`, `results/verify_nodal_line.txt`, `results/boundary_scan.txt`, and `results/SHA256SUMS`) accompany this manuscript.
 

@@ -2,7 +2,7 @@
   "title": "Uniform circle Birman-Schwinger law, compact-support axisymmetric double-logarithmic tail, and annular shell switching in a 3D massive nodal-line semimetal",
   "upload_type": "publication",
   "publication_type": "preprint",
-  "publication_date": "2026-12-30",
+  "publication_date": "2026-12-31",
   "description": "<p>For a three-dimensional massive nodal-line semimetal perturbed by a localized nonnegative potential with finite second spatial moment at weak coupling, we prove lower-gap exclusion, trivial kernel and full circle-space unitary equivalence without spatial symmetry, a uniform all-index logarithmic Birman-Schwinger law, a fixed-coupling double-logarithmic angular tail for compactly supported axisymmetric wells, and certified global annular shell channel switching to m = +-1. Core finite-rank Rayleigh inequalities and Bessel series partial-sum bounds are formalized in Lean 4 alongside exact rational certificates and finite-cutoff numerical corroboration.</p>",
   "creators": [
     {
@@ -12,7 +12,7 @@
     }
   ],
   "license": "cc-by-4.0",
-  "version": "1.0",
+  "version": "1.0.1",
   "related_identifiers": [
     {
       "identifier": "https://github.com/mik-tf/nodal-line-3d-circle-law-shell-switching",
